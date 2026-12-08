@@ -219,6 +219,7 @@ h2 em { font-style: italic; color: var(--accent-light); }
 .contact-link-label { font-size: 10px; color: var(--text3); display: block; }
 .contact-link-value { font-size: 13px; color: var(--text); font-weight: 400; }
 .contact-right { background: var(--surface); border: 0.5px solid var(--border); border-radius: 14px; padding: 1.75rem; }
+.form-privacy { font-size: 11.5px; line-height: 1.55; color: var(--text3); margin-top: 12px; }
 .contact-right h3 { font-family: 'DM Serif Display', serif; font-size: 22px; font-weight: 400; color: var(--text); margin-bottom: 1.25rem; }
 .form-group { margin-bottom: 1rem; }
 .form-group label { display: block; font-size: 11px; font-weight: 500; color: var(--text3); margin-bottom: 5px; letter-spacing: 0.05em; text-transform: uppercase; }
@@ -693,6 +694,7 @@ footer { border-top: 0.5px solid var(--border); padding: 2rem 3rem; display: fle
       <div class="form-group"><label>Email</label><input type="email" data-i18n-placeholder="contact.form.email.ph"></div>
       <div class="form-group"><label data-i18n="contact.form.message">Message</label><textarea data-i18n-placeholder="contact.form.message.ph"></textarea></div>
       <button class="btn-submit" id="submitBtn" onclick="handleSubmit(event)" data-i18n="contact.form.send">Envoyer →</button>
+      <p class="form-privacy" data-i18n="contact.form.privacy">Les informations saisies (nom, e-mail, message) servent uniquement à vous répondre. Elles sont transmises via le service Formspree et conservées 12 mois au maximum. Pour les consulter ou les supprimer, écrivez à mabrizard@gmail.com.</p>
       <p id="formMsg" style="font-size:13px;margin-top:10px;display:none;"></p>
     </div>
   </div>
@@ -720,7 +722,7 @@ const translations = {
     "about.title":"À propos",
     "about.p1.strong":"Vingt ans à faire le lien entre la technique et le business.",
     "about.p1.rest":" Formateur, consultant, directeur de projet, avant-vente — j'ai occupé tous les rôles qui permettent de comprendre un produit, de le vendre et de le déployer. Profil rare : je comprends le code, je lis un compte de résultat et je sais pitcher une salle de direction.",
-    "about.p2":"Ce qui a changé : <strong>j'ai appris à livrer des produits complets avec l'IA.</strong> Pas des prototypes. Des applications en production, utilisées par de vraies personnes, avec auth, persistance, et patterns AI avancés.",
+    "about.p2":"Ce qui a changé : <strong>j'ai appris à livrer des produits complets avec l'IA.</strong> Pas des prototypes. Des applications en production, utilisées par de vraies personnes, avec auth, persistance, et patterns AI avancés. Mon principe : <strong>l'IA exécute, l'humain structure et contrôle.</strong> Je relis, teste et valide ce que l'IA produit avant toute mise en production, avec une attention particulière aux données personnelles.",
     "about.p3":"Ma conviction : <strong>l'AI-native builder n'est pas celui qui sait coder le mieux — c'est celui qui sait livrer.</strong> Autodidacte, quick learner, biais pour l'action — je construis ce que je ne sais pas encore faire. Et quelle que soit la casquette, je pars toujours de la même question : <strong>quelle est la valeur produite ?</strong> Pas de projet pour le projet — chaque initiative mérite un ROI identifié et un impact mesurable.",
     "about.p4":"Bilingue FR/EN. Disponible immédiatement — France et Europe, en hybride.<br><br><em>20 ans de terrain — aujourd'hui, je le prouve autrement.</em>",
     "about.location.label":"Localisation","about.location.value":"France · Europe",
@@ -782,7 +784,7 @@ const translations = {
     "contact.title":"Contact","contact.intro":"Une opportunité, un projet, une question sur l'AI-native building ? Je réponds en moins de 24h.",
     "contact.phone":"Téléphone","contact.form.title":"Envoyer un message","contact.form.name":"Nom",
     "contact.form.name.ph":"Votre nom","contact.form.email.ph":"votre@email.com","contact.form.message":"Message",
-    "contact.form.message.ph":"Votre message...","contact.form.send":"Envoyer →","footer.built":"Built with Claude · Deployed on Vercel"
+    "contact.form.message.ph":"Votre message...","contact.form.send":"Envoyer →","contact.form.privacy":"Les informations saisies (nom, e-mail, message) servent uniquement à vous répondre. Elles sont transmises via le service Formspree et conservées 12 mois au maximum. Pour les consulter ou les supprimer, écrivez à mabrizard@gmail.com.","footer.built":"Built with Claude · Deployed on Vercel"
   },
   en: {
     "nav.about":"About","nav.apps":"Projects","nav.stack":"Stack","nav.experience":"Experience","nav.contact":"Contact","nav.onepager":"↓ One-pager",
@@ -794,7 +796,7 @@ const translations = {
     "about.title":"About",
     "about.p1.strong":"Twenty years bridging the gap between technology and business.",
     "about.p1.rest":" Trainer, consultant, project director, pre-sales — I've held every role that helps you understand a product, sell it, and deploy it. A rare profile: I understand code, I read a P&L, and I know how to pitch a boardroom.",
-    "about.p2":"What changed: <strong>I learned to ship complete products with AI.</strong> Not prototypes. Production applications, used by real people, with auth, persistence, and advanced AI patterns.",
+    "about.p2":"What changed: <strong>I learned to ship complete products with AI.</strong> Not prototypes. Production applications, used by real people, with auth, persistence, and advanced AI patterns. My principle: <strong>AI executes, humans structure and control.</strong> I review, test and validate what AI produces before anything goes live, with particular care for personal data.",
     "about.p3":"My conviction: <strong>an AI-native builder isn't the one who codes best — it's the one who ships.</strong> Self-taught, quick learner, bias for action — I build what I don't yet know how to build. And whatever the role, I always start from the same question: <strong>what value does this create?</strong> No project for the sake of it — every initiative deserves an identified ROI and a measurable impact.",
     "about.p4":"Bilingual FR/EN. Available immediately — France and Europe, hybrid.<br><br><em>20 years in the field — now I prove it differently.</em>",
     "about.location.label":"Location","about.location.value":"France · Europe",
@@ -856,7 +858,7 @@ const translations = {
     "contact.title":"Contact","contact.intro":"An opportunity, a project, a question about AI-native building? I reply within 24 hours.",
     "contact.phone":"Phone","contact.form.title":"Send a message","contact.form.name":"Name",
     "contact.form.name.ph":"Your name","contact.form.email.ph":"your@email.com","contact.form.message":"Message",
-    "contact.form.message.ph":"Your message...","contact.form.send":"Send →","footer.built":"Built with Claude · Deployed on Vercel"
+    "contact.form.message.ph":"Your message...","contact.form.send":"Send →","contact.form.privacy":"The information you enter (name, email, message) is used only to reply to you. It is relayed through the Formspree service and kept for 12 months at most. To access or delete it, email mabrizard@gmail.com.","footer.built":"Built with Claude · Deployed on Vercel"
   }
 };
 
